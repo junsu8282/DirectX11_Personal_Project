@@ -1,0 +1,875 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="00.MainApp">
+      <UniqueIdentifier>{e8c1446f-d68b-429c-803b-6a9457cc52fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="99.Defines">
+      <UniqueIdentifier>{ce854a45-6a35-475d-8655-cb379d1be032}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98.Default">
+      <UniqueIdentifier>{00a0e8fc-8926-4877-aa3c-b6cc3ff3f072}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects">
+      <UniqueIdentifier>{c4cae272-dd94-43ce-85e6-ecc0b24de4d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\BackGround">
+      <UniqueIdentifier>{ef3d146c-47a4-4cea-8ab8-0d3efb6a9884}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97.ShaderFiles">
+      <UniqueIdentifier>{6c97f181-1c24-4522-bedb-7c3ed51e738e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Terrain">
+      <UniqueIdentifier>{2d974beb-fe5f-4430-bca0-fe15325e50c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Camera">
+      <UniqueIdentifier>{75e45318-a739-4941-9854-12d78de671fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Terrain\TerainMesh">
+      <UniqueIdentifier>{a7345945-afe4-4ce8-9b5c-84e39eaf7b1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject">
+      <UniqueIdentifier>{800a5c5b-12f8-4a79-845f-e26645a9bd9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Player">
+      <UniqueIdentifier>{a0d468e4-0b34-4928-81bc-05ef57a873fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Player\Body_Player">
+      <UniqueIdentifier>{f1a89058-a217-461f-b42e-bffeff9113f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Player\Weapon">
+      <UniqueIdentifier>{70104372-c4f7-42be-a753-bce85b09587a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Projectile">
+      <UniqueIdentifier>{a5580918-7180-41d6-a8cb-8f878b07bd74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Projectile\Arrow">
+      <UniqueIdentifier>{fd42abed-f54d-4664-90c8-6119799cf1c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster">
+      <UniqueIdentifier>{73370d7a-9cb7-48f3-92b2-7f604f2027fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03.Component">
+      <UniqueIdentifier>{fdc58937-c4d8-4f9a-8cfa-83c82a3482b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03.Component\State">
+      <UniqueIdentifier>{8c051722-a90c-4d26-a875-d8e35d3f6654}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI">
+      <UniqueIdentifier>{8842eef8-941f-447a-96e8-4b473e093ec3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Stone_Golem">
+      <UniqueIdentifier>{1df9258b-6c36-4317-99b7-fa9d5177a512}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Projectile\Stone">
+      <UniqueIdentifier>{59a42923-d069-4e26-981b-11a6b4d68fe1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Bat">
+      <UniqueIdentifier>{aad19839-3476-49e8-a34a-9b2cf46acf01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Plant">
+      <UniqueIdentifier>{586cc68e-7c95-4872-9e75-7b77a51b8fc3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Projectile\Bullet">
+      <UniqueIdentifier>{065f623d-dbcd-4d7c-a5c5-28db0feab3a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Lobby">
+      <UniqueIdentifier>{8cf0e7cc-52c1-462e-8efb-17ac0e9f61b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Lobby\ChapterUI">
+      <UniqueIdentifier>{ed40735e-2738-4235-b02e-c475840bec70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Lobby\Button">
+      <UniqueIdentifier>{ff263d8f-c236-46c9-8ef4-67e0e54bdd1e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\BackGround\Lobby">
+      <UniqueIdentifier>{a186970a-ab4c-4a6d-9b45-be0b427e64d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\BackGround\Loading">
+      <UniqueIdentifier>{9bd92325-7900-4684-bd31-2aaccf1503fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Treant">
+      <UniqueIdentifier>{539033c5-c003-4185-8f0b-7853387d916c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Micro_Skeleton">
+      <UniqueIdentifier>{d7871c36-4ef6-4dfe-9f02-c28a593f2820}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Projectile\Seed">
+      <UniqueIdentifier>{594b452d-aaa2-435a-b111-375a0e965757}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Target">
+      <UniqueIdentifier>{6d2e8b90-03d7-42d4-984e-b6bab438bada}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Object">
+      <UniqueIdentifier>{6b610e17-a4b9-4021-a3b9-18664180a209}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\LevelUI">
+      <UniqueIdentifier>{2c12fa47-615a-4a13-9e46-3afd82e983e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Object\Obstacle">
+      <UniqueIdentifier>{18d4a152-3963-4ac7-a923-f057b035ef05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Object\Obstacle\Water">
+      <UniqueIdentifier>{c9366813-7c8e-4a68-a8d5-54d236a478ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Object\Obstacle\Gear">
+      <UniqueIdentifier>{adc9b7e5-827c-4351-b13e-8f4ba5aaec17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Object\Obstacle\Splinter">
+      <UniqueIdentifier>{05dd170e-9b51-434d-bc7a-b71eb257df1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Object\Obstacle\Box">
+      <UniqueIdentifier>{ad6f8848-d9ae-46a5-8acb-a2751ab87c6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\AngelNPC">
+      <UniqueIdentifier>{cc426e73-9fdb-4c24-bed0-d3bb2b3839f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Skill">
+      <UniqueIdentifier>{bf518fcd-4d5c-4015-a680-24c7c52f5ab8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Skill\SkillButton">
+      <UniqueIdentifier>{78f6e16a-2b47-4091-b7b6-1019bc6ffbb6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Skill\Skill">
+      <UniqueIdentifier>{23b51dee-0f23-4c56-968e-37b87e4e6e0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Object\Obstacle\Gear\Wheel">
+      <UniqueIdentifier>{91a4220e-7c76-4398-b2a3-e40df9e825f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Skill\Miscellaneous">
+      <UniqueIdentifier>{8111e981-659a-4e10-b6fb-72e651c50b5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Tentacle">
+      <UniqueIdentifier>{77cc2396-5d5a-44fe-932b-996c43283ae8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Tentacle\TentacleAttack">
+      <UniqueIdentifier>{a7267570-021f-487e-bca7-271adc4aa1b0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Projectile\Bullet\FireArea">
+      <UniqueIdentifier>{49fdf47e-0cdf-4f78-b563-2412b1320342}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Tentacle\RedCircle">
+      <UniqueIdentifier>{31ae4acb-eeef-4dc0-9dc6-83e9dcbf149e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Particle">
+      <UniqueIdentifier>{8c31a2b4-8c0f-46f7-a808-1965794e592e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Particle\Red">
+      <UniqueIdentifier>{fa412a8d-d3c3-4430-a179-f3289beb22b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Particle\Fire">
+      <UniqueIdentifier>{3ae50466-ccbb-4689-82be-11b2adc13a0e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\TrailRenderer">
+      <UniqueIdentifier>{a9e32864-dedf-4a11-bab3-e971c48b99c9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect">
+      <UniqueIdentifier>{24d94ac6-f004-4586-af58-1e1cbc5dae19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\FootStep">
+      <UniqueIdentifier>{d748ee89-81a8-45e2-8261-0f82ca45abde}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\LandingEffect">
+      <UniqueIdentifier>{cc838561-7bc2-4f24-b3e8-c75d0e462dcf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Player\Skill">
+      <UniqueIdentifier>{53513f4e-c6de-4f9b-b0e6-345edc72faa6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Player\Skill\Shield">
+      <UniqueIdentifier>{92c21b98-fd2a-46bc-a0e5-b5b4a812832c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Player\Skill\Orbit">
+      <UniqueIdentifier>{6c94acf4-bccd-4b80-9b6c-8e889153dfa7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\LevelUI\LevelUp">
+      <UniqueIdentifier>{68374ccb-f044-41fb-836f-e3c7e49b856e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\HPBar">
+      <UniqueIdentifier>{70afee93-a1a5-4866-9a96-81690288c23a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\HPBar\MonsterHpBar">
+      <UniqueIdentifier>{6e7b87df-91bc-4c51-9362-bd1b789cad8a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels">
+      <UniqueIdentifier>{cc644f60-4ecb-49a8-8586-e9c4ccbdb419}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\Loading">
+      <UniqueIdentifier>{783aa7d0-e4a9-47f3-b857-f5b824dad2b8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\Loading\Loader">
+      <UniqueIdentifier>{17ab5a45-d880-40f6-b518-e747936c79d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\Logo">
+      <UniqueIdentifier>{7fa67ac9-2f2d-435f-bf35-849f5cbedd3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay">
+      <UniqueIdentifier>{8b1d5579-1fb9-493c-96b9-62d618153e5d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage">
+      <UniqueIdentifier>{6d88937f-47eb-4a0a-9b3c-209820e11852}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage1">
+      <UniqueIdentifier>{d3b2bf14-cece-45e1-95d0-5f6210e618df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage2">
+      <UniqueIdentifier>{ff65121d-8e14-4e6e-9fd4-8605bddfffac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage3">
+      <UniqueIdentifier>{80aa065e-ae85-4ccb-bee6-ba9a967dc067}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage4">
+      <UniqueIdentifier>{aa007461-b40d-494e-a238-150c860a0fad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage5">
+      <UniqueIdentifier>{ffee9222-d32b-4afc-9908-231045271b44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage6">
+      <UniqueIdentifier>{ad40cc77-eff9-4d5c-814d-ba9863dca5db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage7">
+      <UniqueIdentifier>{39357ee9-64d6-4860-a152-d746f3e6987b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage8">
+      <UniqueIdentifier>{54746c52-a71f-4346-947d-5ca70ddaea60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage9">
+      <UniqueIdentifier>{ab90354d-39de-4989-a567-497ce8af9cc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\GamePlay\Stage\Stage10">
+      <UniqueIdentifier>{114bcf3d-ad48-4de9-bed0-59fe02e31a65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01.Levels\Lobby">
+      <UniqueIdentifier>{59486fd1-a798-445d-b390-fa4d3644c767}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\HPBar\BossHpBar">
+      <UniqueIdentifier>{b4a9dd28-9192-4c14-b898-58112a4a2963}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\GameOver">
+      <UniqueIdentifier>{e420fe07-17f7-402d-9b04-192f2d2bfe1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Skill\SkillBg">
+      <UniqueIdentifier>{3dc6712e-2baf-4efe-847f-404b2ccccc44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\GameOver\GameOverBg">
+      <UniqueIdentifier>{be7577c4-1fe3-442f-aa0e-8020ec8b3c9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\GameOver\GameOverButton">
+      <UniqueIdentifier>{e4c80b8d-188e-4f71-84f0-a871712dc529}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\DoorOpen">
+      <UniqueIdentifier>{b81d48ee-acda-4f79-bd3c-137b56b44218}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\ProjectileCollision">
+      <UniqueIdentifier>{c4f1f35e-2722-452e-a7f4-1723b9678dd9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Object\Coin">
+      <UniqueIdentifier>{b6c02543-e0a7-4ef8-af4c-fc4d3e9f4917}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\Freezing">
+      <UniqueIdentifier>{41aaa688-e2fa-4840-a44d-44338422aaf5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Skill\AngelSkill">
+      <UniqueIdentifier>{c593f900-ed18-4453-888c-470c5ca305f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Skill\AngelSkill\AngelButton">
+      <UniqueIdentifier>{7722c1dd-da5e-4b7b-8f47-9b00b91b804d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\Skill\AngelSkill\AngelSkill">
+      <UniqueIdentifier>{be6fcebc-f92a-43cb-ad2b-68eff79014da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\AttackSpeed">
+      <UniqueIdentifier>{ee3ed0f7-20a1-4d41-a499-36bb135113a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\AttackSpeed\AttackSpeedBg">
+      <UniqueIdentifier>{320bc444-b185-44ae-91f8-d43ee314be45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\LandObject\Monster\Ghost">
+      <UniqueIdentifier>{abc261f5-7517-4d8b-b768-b7831b96286a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\DamageFont">
+      <UniqueIdentifier>{0ab8135c-a109-403d-b4de-8e8802928ea1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\GameOver\Advertisement">
+      <UniqueIdentifier>{448f2339-81f0-4a65-98df-7395aa55ddce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\DeadEffect">
+      <UniqueIdentifier>{1e3b18a5-2beb-4e4c-ba86-d436e143e719}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\Effect\HitEffect">
+      <UniqueIdentifier>{ea1e35d3-a889-4d93-92a1-c5d0aff9c94d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\HPBar\MonsterHpBar\PlayerHpBar">
+      <UniqueIdentifier>{f5b3b064-aa21-454e-baea-98412e3c48db}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02.GameObjects\UI\End">
+      <UniqueIdentifier>{1940b984-19bb-4bc6-869b-631e931a7310}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Client.h">
+      <Filter>98.Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>98.Default</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>98.Default</Filter>
+    </ClInclude>
+    <ClInclude Include="..\public\MainApp.h">
+      <Filter>00.MainApp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_GamePlay.h">
+      <Filter>01.Levels\GamePlay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Loading.h">
+      <Filter>01.Levels\Loading</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Logo.h">
+      <Filter>01.Levels\Logo</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loader.h">
+      <Filter>01.Levels\Loading\Loader</Filter>
+    </ClInclude>
+    <ClInclude Include="..\public\BackGround.h">
+      <Filter>02.GameObjects\BackGround</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Terrain.h">
+      <Filter>02.GameObjects\Terrain</Filter>
+    </ClInclude>
+    <ClInclude Include="..\public\Camera_Free.h">
+      <Filter>02.GameObjects\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>98.Default</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\TerrainMesh.h">
+      <Filter>02.GameObjects\Terrain\TerainMesh</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Object.h">
+      <Filter>02.GameObjects\LandObject\Object</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Body_Player.h">
+      <Filter>02.GameObjects\LandObject\Player\Body_Player</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Projectile.h">
+      <Filter>02.GameObjects\Projectile</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Arrow.h">
+      <Filter>02.GameObjects\Projectile\Arrow</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Client_Defines.h">
+      <Filter>99.Defines</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\LandObject.h">
+      <Filter>02.GameObjects\LandObject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\State.h">
+      <Filter>03.Component\State</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Lobby.h">
+      <Filter>01.Levels\Lobby</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Lobby.h">
+      <Filter>02.GameObjects\BackGround\Lobby</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Button.h">
+      <Filter>02.GameObjects\UI\Lobby\Button</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ChapterUI.h">
+      <Filter>02.GameObjects\UI\Lobby\ChapterUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Stone_Golem.h">
+      <Filter>02.GameObjects\LandObject\Monster\Stone_Golem</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Stone.h">
+      <Filter>02.GameObjects\Projectile\Stone</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Bat.h">
+      <Filter>02.GameObjects\LandObject\Monster\Bat</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Plant.h">
+      <Filter>02.GameObjects\LandObject\Monster\Plant</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Bullet.h">
+      <Filter>02.GameObjects\Projectile\Bullet</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Loading.h">
+      <Filter>02.GameObjects\BackGround\Loading</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Treant.h">
+      <Filter>02.GameObjects\LandObject\Monster\Treant</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Seed.h">
+      <Filter>02.GameObjects\Projectile\Seed</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Micro_Skeleton.h">
+      <Filter>02.GameObjects\LandObject\Monster\Micro_Skeleton</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Target.h">
+      <Filter>02.GameObjects\UI\Target</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage1.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage1</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage2.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage2</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage3.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage3</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage4.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage4</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage5.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage5</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\LevelUI.h">
+      <Filter>02.GameObjects\UI\LevelUI</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Water.h">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Water</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Splinter.h">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Splinter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Gear.h">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Gear</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Box.h">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Box</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage6.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage6</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage7.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage7</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage8.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage8</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage9.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage9</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Level_Stage10.h">
+      <Filter>01.Levels\GamePlay\Stage\Stage10</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\AngelNPC.h">
+      <Filter>02.GameObjects\UI\AngelNPC</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\SkillButton.h">
+      <Filter>02.GameObjects\UI\Skill\SkillButton</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Skill.h">
+      <Filter>02.GameObjects\UI\Skill\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Wheel.h">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Gear\Wheel</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Miscellaneous.h">
+      <Filter>02.GameObjects\UI\Skill\Miscellaneous</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Shield.h">
+      <Filter>02.GameObjects\LandObject\Player\Skill\Shield</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Tentacle.h">
+      <Filter>02.GameObjects\LandObject\Monster\Tentacle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Monster.h">
+      <Filter>02.GameObjects\LandObject\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\TentacleAttack.h">
+      <Filter>02.GameObjects\LandObject\Monster\Tentacle\TentacleAttack</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Area.h">
+      <Filter>02.GameObjects\Projectile\Bullet\FireArea</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\RedCircle.h">
+      <Filter>02.GameObjects\LandObject\Monster\Tentacle\RedCircle</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Particle_Red.h">
+      <Filter>02.GameObjects\Particle\Red</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Particle_Fire.h">
+      <Filter>02.GameObjects\Particle\Fire</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\TrailRenderer.h">
+      <Filter>02.GameObjects\TrailRenderer</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\FootStep.h">
+      <Filter>02.GameObjects\Effect\FootStep</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\LandingEffect.h">
+      <Filter>02.GameObjects\Effect\LandingEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Orbit.h">
+      <Filter>02.GameObjects\LandObject\Player\Skill\Orbit</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\LevelUp.h">
+      <Filter>02.GameObjects\UI\LevelUI\LevelUp</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\MonsterHpBar.h">
+      <Filter>02.GameObjects\UI\HPBar\MonsterHpBar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Player.h">
+      <Filter>02.GameObjects\LandObject\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Weapon.h">
+      <Filter>02.GameObjects\LandObject\Player\Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\PlayerHpBar.h">
+      <Filter>02.GameObjects\UI\HPBar\MonsterHpBar\PlayerHpBar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\SkillBg.h">
+      <Filter>02.GameObjects\UI\Skill\SkillBg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\GameOverBg.h">
+      <Filter>02.GameObjects\UI\GameOver\GameOverBg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\GameOverButton.h">
+      <Filter>02.GameObjects\UI\GameOver\GameOverButton</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\DoorOpen.h">
+      <Filter>02.GameObjects\Effect\DoorOpen</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\BossHpBar.h">
+      <Filter>02.GameObjects\UI\HPBar\BossHpBar</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\ProjectileCollision.h">
+      <Filter>02.GameObjects\Effect\ProjectileCollision</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Coin.h">
+      <Filter>02.GameObjects\LandObject\Object\Coin</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\HitEffect.h">
+      <Filter>02.GameObjects\Effect\HitEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Freezing.h">
+      <Filter>02.GameObjects\Effect\Freezing</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\AngelButton.h">
+      <Filter>02.GameObjects\UI\Skill\AngelSkill\AngelButton</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\AngelSkill.h">
+      <Filter>02.GameObjects\UI\Skill\AngelSkill\AngelSkill</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\AttackSpeed.h">
+      <Filter>02.GameObjects\Effect\AttackSpeed</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\AttackSpeedBg.h">
+      <Filter>02.GameObjects\Effect\AttackSpeed\AttackSpeedBg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Ghost.h">
+      <Filter>02.GameObjects\LandObject\Monster\Ghost</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\DamageFont.h">
+      <Filter>02.GameObjects\UI\DamageFont</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\Advertisement.h">
+      <Filter>02.GameObjects\UI\GameOver\Advertisement</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\DeadEffect.h">
+      <Filter>02.GameObjects\Effect\DeadEffect</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Public\End.h">
+      <Filter>02.GameObjects\UI\End</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Client.cpp">
+      <Filter>98.Default</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>98.Default</Filter>
+    </ClCompile>
+    <ClCompile Include="..\private\MainApp.cpp">
+      <Filter>00.MainApp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_GamePlay.cpp">
+      <Filter>01.Levels\GamePlay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Loading.cpp">
+      <Filter>01.Levels\Loading</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Logo.cpp">
+      <Filter>01.Levels\Logo</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loader.cpp">
+      <Filter>01.Levels\Loading\Loader</Filter>
+    </ClCompile>
+    <ClCompile Include="..\private\BackGround.cpp">
+      <Filter>02.GameObjects\BackGround</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Terrain.cpp">
+      <Filter>02.GameObjects\Terrain</Filter>
+    </ClCompile>
+    <ClCompile Include="..\private\Camera_Free.cpp">
+      <Filter>02.GameObjects\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\TerrainMesh.cpp">
+      <Filter>02.GameObjects\Terrain\TerainMesh</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Object.cpp">
+      <Filter>02.GameObjects\LandObject\Object</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Body_Player.cpp">
+      <Filter>02.GameObjects\LandObject\Player\Body_Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Weapon.cpp">
+      <Filter>02.GameObjects\LandObject\Player\Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Projectile.cpp">
+      <Filter>02.GameObjects\Projectile</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Arrow.cpp">
+      <Filter>02.GameObjects\Projectile\Arrow</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\State.cpp">
+      <Filter>03.Component\State</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Lobby.cpp">
+      <Filter>01.Levels\Lobby</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Lobby.cpp">
+      <Filter>02.GameObjects\BackGround\Lobby</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Button.cpp">
+      <Filter>02.GameObjects\UI\Lobby\Button</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ChapterUI.cpp">
+      <Filter>02.GameObjects\UI\Lobby\ChapterUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Stone_Golem.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Stone_Golem</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Stone.cpp">
+      <Filter>02.GameObjects\Projectile\Stone</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Bat.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Bat</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Plant.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Plant</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Bullet.cpp">
+      <Filter>02.GameObjects\Projectile\Bullet</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Loading.cpp">
+      <Filter>02.GameObjects\BackGround\Loading</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Treant.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Treant</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Seed.cpp">
+      <Filter>02.GameObjects\Projectile\Seed</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Micro_Skeleton.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Micro_Skeleton</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Target.cpp">
+      <Filter>02.GameObjects\UI\Target</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage1.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage1</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\LandObject.cpp">
+      <Filter>02.GameObjects\LandObject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage2.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage2</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage3.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage3</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage4.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage4</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage5.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage5</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\LevelUI.cpp">
+      <Filter>02.GameObjects\UI\LevelUI</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Water.cpp">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Water</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Splinter.cpp">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Splinter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Gear.cpp">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Gear</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Box.cpp">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Box</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage6.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage6</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage7.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage7</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage8.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage8</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage9.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage9</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Level_Stage10.cpp">
+      <Filter>01.Levels\GamePlay\Stage\Stage10</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\AngelNPC.cpp">
+      <Filter>02.GameObjects\UI\AngelNPC</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\SkillButton.cpp">
+      <Filter>02.GameObjects\UI\Skill\SkillButton</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Skill.cpp">
+      <Filter>02.GameObjects\UI\Skill\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Wheel.cpp">
+      <Filter>02.GameObjects\LandObject\Object\Obstacle\Gear\Wheel</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Miscellaneous.cpp">
+      <Filter>02.GameObjects\UI\Skill\Miscellaneous</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Shield.cpp">
+      <Filter>02.GameObjects\LandObject\Player\Skill\Shield</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Monster.cpp">
+      <Filter>02.GameObjects\LandObject\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Tentacle.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Tentacle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\TentacleAttack.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Tentacle\TentacleAttack</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Area.cpp">
+      <Filter>02.GameObjects\Projectile\Bullet\FireArea</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\RedCircle.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Tentacle\RedCircle</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Particle_Red.cpp">
+      <Filter>02.GameObjects\Particle\Red</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Particle_Fire.cpp">
+      <Filter>02.GameObjects\Particle\Fire</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\TrailRenderer.cpp">
+      <Filter>02.GameObjects\TrailRenderer</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\FootStep.cpp">
+      <Filter>02.GameObjects\Effect\FootStep</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\LandingEffect.cpp">
+      <Filter>02.GameObjects\Effect\LandingEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\LevelUp.cpp">
+      <Filter>02.GameObjects\UI\LevelUI\LevelUp</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\MonsterHpBar.cpp">
+      <Filter>02.GameObjects\UI\HPBar\MonsterHpBar</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Orbit.cpp">
+      <Filter>02.GameObjects\LandObject\Player\Skill\Orbit</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Player.cpp">
+      <Filter>02.GameObjects\LandObject\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\PlayerHpBar.cpp">
+      <Filter>02.GameObjects\UI\HPBar\MonsterHpBar\PlayerHpBar</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\SkillBg.cpp">
+      <Filter>02.GameObjects\UI\Skill\SkillBg</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\GameOverBg.cpp">
+      <Filter>02.GameObjects\UI\GameOver\GameOverBg</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\GameOverButton.cpp">
+      <Filter>02.GameObjects\UI\GameOver\GameOverButton</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\DoorOpen.cpp">
+      <Filter>02.GameObjects\Effect\DoorOpen</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\BossHpBar.cpp">
+      <Filter>02.GameObjects\UI\HPBar\BossHpBar</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\ProjectileCollision.cpp">
+      <Filter>02.GameObjects\Effect\ProjectileCollision</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Coin.cpp">
+      <Filter>02.GameObjects\LandObject\Object\Coin</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\HitEffect.cpp">
+      <Filter>02.GameObjects\Effect\HitEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Freezing.cpp">
+      <Filter>02.GameObjects\Effect\Freezing</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\AngelButton.cpp">
+      <Filter>02.GameObjects\UI\Skill\AngelSkill\AngelButton</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\AngelSkill.cpp">
+      <Filter>02.GameObjects\UI\Skill\AngelSkill\AngelSkill</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\AttackSpeed.cpp">
+      <Filter>02.GameObjects\Effect\AttackSpeed</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\AttackSpeedBg.cpp">
+      <Filter>02.GameObjects\Effect\AttackSpeed\AttackSpeedBg</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Ghost.cpp">
+      <Filter>02.GameObjects\LandObject\Monster\Ghost</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\DamageFont.cpp">
+      <Filter>02.GameObjects\UI\DamageFont</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\Advertisement.cpp">
+      <Filter>02.GameObjects\UI\GameOver\Advertisement</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\DeadEffect.cpp">
+      <Filter>02.GameObjects\Effect\DeadEffect</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Private\End.cpp">
+      <Filter>02.GameObjects\UI\End</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="Client.ico">
+      <Filter>98.Default</Filter>
+    </Image>
+    <Image Include="small.ico">
+      <Filter>98.Default</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Client.rc">
+      <Filter>98.Default</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="..\Bin\ShaderFiles\Shader_VtxPosTex.hlsl">
+      <Filter>97.ShaderFiles</Filter>
+    </FxCompile>
+    <FxCompile Include="..\Bin\ShaderFiles\Shader_VtxNorTex.hlsl">
+      <Filter>97.ShaderFiles</Filter>
+    </FxCompile>
+    <FxCompile Include="..\Bin\ShaderFiles\Shader_VtxModel.hlsl">
+      <Filter>97.ShaderFiles</Filter>
+    </FxCompile>
+    <FxCompile Include="..\Bin\ShaderFiles\Shader_VtxAnimModel.hlsl">
+      <Filter>97.ShaderFiles</Filter>
+    </FxCompile>
+    <FxCompile Include="..\Bin\ShaderFiles\Shader_VtxInstance_Point.hlsl">
+      <Filter>97.ShaderFiles</Filter>
+    </FxCompile>
+    <FxCompile Include="..\Bin\ShaderFiles\Shader_VtxInstance_Rect.hlsl">
+      <Filter>97.ShaderFiles</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt">
+      <Filter>99.Defines</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
